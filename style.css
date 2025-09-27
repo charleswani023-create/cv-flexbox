@@ -1,0 +1,130 @@
+body {
+  font-family: 'Segoe UI', sans-serif;
+  margin: 0;
+  padding: 1rem;
+  background-color: #eaeaea;
+}
+
+.resume {
+  display: flex;
+  flex-direction: column;
+  max-width: 900px;
+  margin: auto;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.column {
+  padding: 1rem;
+}
+
+.left {
+  background-color: yellow; /* yello */
+}
+
+.right {
+  background-color: orangered; /* orangered */
+}
+
+.left-group,
+.right-group {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.profile-image {
+  text-align: left;
+}
+
+.profile-image img {
+  width: 200px;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 2px solid #ccc;
+}
+
+.header h1 {
+  font-size: 1.8rem;
+  margin: 0;
+  color: #333;
+}
+
+.title {
+  font-size: 1rem;
+  color: #777;
+  margin-bottom: 1rem;
+}
+
+h2 {
+  font-size: 1.2rem;
+  color: #444;
+  margin-top: 1rem;
+}
+
+h3 {
+  font-size: 1rem;
+  color: #555;
+  margin: 0.5rem 0 0.2rem;
+}
+
+ul {
+  padding-left: 1.2rem;
+  margin: 0.5rem 0;
+}
+
+section {
+  margin-bottom: 1rem;
+}
+
+/* Responsive layout for wider screens */
+@media (min-width: 600px) {
+  .resume {
+    flex-direction: row;
+  }
+
+  .left {
+    flex: 0.3;
+    border-right: 1px solid #ddd;
+  }
+
+  .right {
+    flex: 0.7;
+    padding-left: 2rem;
+  }
+
+  .profile-image {
+    text-align: center;
+  }
+
+  .header h1,
+  .title {
+    text-align: left;
+  }
+}
+.skills-grid {
+  display: flex;
+  flex-direction: row;
+  gap: 1rem;
+}
+
+.skills-grid ul {
+  list-style: none;
+  padding-left: 0;
+}
+
+.skills-grid li {
+  margin-bottom: 0.5rem;
+}
+
+/* Two-column layout for wider screens */
+@media (min-width: 600px) {
+  .skills-grid {
+    flex-direction: column;
+    justify-content: space-between;
+  }
+
+  .skills-grid ul {
+    width: 48%;
+  }
+}
